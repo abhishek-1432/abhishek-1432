@@ -62,7 +62,7 @@
   <a href="https://www.linkedin.com/in/abhishek-abhishek-a74848367/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:abhiyogi0123@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhiyogi0123@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
